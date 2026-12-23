@@ -6,19 +6,40 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Joe Canal's Parsippany · Reels</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#000;color:#fff;font:16px/1.4 -apple-system,system-ui,Segoe UI,Roboto,sans-serif}
-main{max-width:520px;margin:0 auto;padding:12px 10px 40px;display:grid;gap:18px}
-video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#111;display:block}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#000;color:#fff;font:15px/1.4 -apple-system,system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:12px 8px 40px;display:grid;gap:26px}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+figure{margin:0}
+figcaption{font-weight:700;font-size:14px;margin:0 0 6px 2px;color:#bbb}
+figcaption.n{color:#ffd84a}
+a{display:block;position:relative;color:#fff;text-decoration:none}
+img,video{width:100%;aspect-ratio:9/16;object-fit:cover;object-position:top;border-radius:12px;background:#111;display:block}
+a span{position:absolute;left:6px;right:6px;bottom:6px;background:rgba(0,0,0,.7);border-radius:8px;padding:7px;text-align:center;font-size:13px;font-weight:700}
 </style>
 </head>
 <body>
 <main>
-<video src="v/1.mp4" playsinline controls preload="metadata"></video>
-<video src="v/2.mp4" playsinline controls preload="metadata"></video>
-<video src="v/3.mp4" playsinline controls preload="metadata"></video>
-<video src="v/4.mp4" playsinline controls preload="metadata"></video>
+<section>
+ <figure><figcaption>Original</figcaption><a href="https://www.instagram.com/joecanals.parsippany/reel/Dfw0sAENv4i/"><img data-f="o/Dfw0sAENv4i-00.jpg,o/Dfw0sAENv4i-01.jpg,o/Dfw0sAENv4i-02.jpg,o/Dfw0sAENv4i-03.jpg,o/Dfw0sAENv4i-04.jpg,o/Dfw0sAENv4i-05.jpg,o/Dfw0sAENv4i-06.jpg,o/Dfw0sAENv4i-07.jpg,o/Dfw0sAENv4i-08.jpg,o/Dfw0sAENv4i-09.jpg,o/Dfw0sAENv4i-10.jpg,o/Dfw0sAENv4i-11.jpg,o/Dfw0sAENv4i-12.jpg" src="o/Dfw0sAENv4i-00.jpg" alt="Original reel"><span>Watch original ▶</span></a></figure>
+ <figure><figcaption class="n">New version</figcaption><video src="v/1.mp4" playsinline controls preload="metadata"></video></figure>
+</section>
+<section>
+ <figure><figcaption>Original</figcaption><a href="https://www.instagram.com/joecanals.parsippany/reel/DeZStD8BzOK/"><img data-f="o/DeZStD8BzOK-00.jpg,o/DeZStD8BzOK-01.jpg,o/DeZStD8BzOK-02.jpg,o/DeZStD8BzOK-03.jpg,o/DeZStD8BzOK-04.jpg,o/DeZStD8BzOK-05.jpg,o/DeZStD8BzOK-06.jpg,o/DeZStD8BzOK-07.jpg,o/DeZStD8BzOK-08.jpg" src="o/DeZStD8BzOK-00.jpg" alt="Original reel"><span>Watch original ▶</span></a></figure>
+ <figure><figcaption class="n">New version</figcaption><video src="v/2.mp4" playsinline controls preload="metadata"></video></figure>
+</section>
+<section>
+ <figure><figcaption>Original</figcaption><a href="https://www.instagram.com/joecanals.parsippany/reel/DfXECPkhho3/"><img data-f="o/DfXECPkhho3-00.jpg,o/DfXECPkhho3-01.jpg,o/DfXECPkhho3-02.jpg,o/DfXECPkhho3-03.jpg,o/DfXECPkhho3-04.jpg,o/DfXECPkhho3-05.jpg,o/DfXECPkhho3-06.jpg,o/DfXECPkhho3-07.jpg" src="o/DfXECPkhho3-00.jpg" alt="Original reel"><span>Watch original ▶</span></a></figure>
+ <figure><figcaption class="n">New version</figcaption><video src="v/3.mp4" playsinline controls preload="metadata"></video></figure>
+</section>
+<section>
+ <figure><figcaption>Original</figcaption><a href="https://www.instagram.com/joecanals.parsippany/reel/DfhVdFiBlKm/"><img data-f="o/DfhVdFiBlKm-00.jpg,o/DfhVdFiBlKm-01.jpg,o/DfhVdFiBlKm-02.jpg,o/DfhVdFiBlKm-03.jpg,o/DfhVdFiBlKm-04.jpg" src="o/DfhVdFiBlKm-00.jpg" alt="Original reel"><span>Watch original ▶</span></a></figure>
+ <figure><figcaption class="n">New version</figcaption><video src="v/4.mp4" playsinline controls preload="metadata"></video></figure>
+</section>
 </main>
-<script>document.addEventListener("play",e=>{document.querySelectorAll("video").forEach(v=>{if(v!==e.target)v.pause()})},true)</script>
+<script>
+let k=0;setInterval(()=>{k++;document.querySelectorAll("img[data-f]").forEach(i=>{const f=i.dataset.f.split(",");i.src=f[k%f.length]})},900);
+document.addEventListener("play",e=>{document.querySelectorAll("video").forEach(v=>{if(v!==e.target)v.pause()})},true);
+</script>
 </body>
 </html>
